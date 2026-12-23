@@ -1,0 +1,196 @@
+{
+ "files": {
+  "valid/anisou.pdb": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/crlf.pdb": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/single.cif": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/single.pdb": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/three_models.cif": {
+   "atoms": 195,
+   "atoms_per_model": 65,
+   "atoms_sha256": "4dcb26f09c0783affa57a802203e41aa008b5525d1689bddd756b2422ab79db9",
+   "biopython_atoms_per_model": [
+    65,
+    65,
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 3
+  },
+  "valid/three_models.pdb": {
+   "atoms": 195,
+   "atoms_per_model": 65,
+   "atoms_sha256": "4dcb26f09c0783affa57a802203e41aa008b5525d1689bddd756b2422ab79db9",
+   "biopython_atoms_per_model": [
+    65,
+    65,
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 3
+  },
+  "valid/written_by_biopython.cif": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/written_by_biopython.pdb": {
+   "atoms": 65,
+   "atoms_per_model": 65,
+   "atoms_sha256": "eec764de1eb9ce67b63be272b07ccdb8442730554a3750ca87b020263b0714e9",
+   "biopython_atoms_per_model": [
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 1
+  },
+  "valid/written_by_gemmi.cif": {
+   "atoms": 195,
+   "atoms_per_model": 65,
+   "atoms_sha256": "4dcb26f09c0783affa57a802203e41aa008b5525d1689bddd756b2422ab79db9",
+   "biopython_atoms_per_model": [
+    65,
+    65,
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 3
+  },
+  "valid/written_by_gemmi.pdb": {
+   "atoms": 195,
+   "atoms_per_model": 65,
+   "atoms_sha256": "4dcb26f09c0783affa57a802203e41aa008b5525d1689bddd756b2422ab79db9",
+   "biopython_atoms_per_model": [
+    65,
+    65,
+    65
+   ],
+   "elements": {
+    "C": 29,
+    "D": 1,
+    "FE": 1,
+    "H": 1,
+    "N": 15,
+    "O": 17,
+    "S": 1
+   },
+   "models": 3
+  }
+ },
+ "readers": {
+  "biopython": "1.88",
+  "gemmi": "0.7.5"
+ }
+}

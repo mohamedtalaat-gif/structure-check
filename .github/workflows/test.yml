@@ -1,0 +1,27 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: tests, with the count of declared against run
+        run: python scripts/check_test_count.py tests --min 170
+      - name: build the wheel and use it in a clean environment
+        run: |
+          python -m pip install build
+          python -m build --wheel --outdir dist
+          python -m venv "$RUNNER_TEMP/clean"
+          "$RUNNER_TEMP/clean/bin/pip" install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/clean/bin/structure-check" "$GITHUB_WORKSPACE/tests/fixtures/valid/single.pdb" "$GITHUB_WORKSPACE/tests/fixtures/valid/three_models.cif"
+          if "$RUNNER_TEMP/clean/bin/structure-check" "$GITHUB_WORKSPACE/tests/fixtures/hostile/pdb_nan_x.pdb"; then exit 1; fi

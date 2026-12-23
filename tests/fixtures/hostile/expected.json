@@ -1,0 +1,872 @@
+{
+ "hostile/cif_alt_two_letters.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_asym_unknown.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_atom_name_unknown.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_atom_site_as_loop_and_item.cif": {
+  "code": "cif-mixed-loop",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_atoms_too_close.cif": {
+  "code": "atoms-too-close",
+  "format": null,
+  "line": 36
+ },
+ "hostile/cif_b_factor_10000.cif": {
+  "code": "bad-b-factor",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_b_factor_9999_99_is_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_b_factor_text.cif": {
+  "code": "bad-b-factor",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_closing_bracket.cif": {
+  "code": "cif-reserved-word",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_comp_unknown.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_dollar_reference.cif": {
+  "code": "cif-reserved-word",
+  "format": null,
+  "line": 5
+ },
+ "hostile/cif_duplicate_atom_other_id.cif": {
+  "code": "duplicate-atom",
+  "format": null,
+  "line": 36
+ },
+ "hostile/cif_duplicate_id.cif": {
+  "code": "cif-duplicate-id",
+  "format": null,
+  "line": 36
+ },
+ "hostile/cif_duplicate_tag.cif": {
+  "code": "cif-duplicate-tag",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_duplicate_tag_other_case.cif": {
+  "code": "cif-duplicate-tag",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_element_unknown.cif": {
+  "code": "bad-element",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_element_unknown_mark.cif": {
+  "code": "bad-element",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_empty.cif": {
+  "code": "empty-file",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_empty_quoted_atom_name.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_exponent_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_first_model_differs.cif": {
+  "code": "models-differ",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_five_digits_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_forced_as_pdb.cif": {
+  "code": "unknown-record",
+  "format": "pdb",
+  "line": 1
+ },
+ "hostile/cif_global.cif": {
+  "code": "cif-reserved-word",
+  "format": null,
+  "line": 5
+ },
+ "hostile/cif_group_anisou.cif": {
+  "code": "cif-bad-group",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_group_misspelt.cif": {
+  "code": "cif-bad-group",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_id_text.cif": {
+  "code": "cif-bad-id",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_id_unknown.cif": {
+  "code": "cif-bad-id",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_inapplicable_z.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_infinity_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_large_coordinates_are_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_line_of_10000_characters_is_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_line_too_long.cif": {
+  "code": "line-too-long",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_loop_one_value_too_many.cif": {
+  "code": "cif-loop-ragged",
+  "format": null,
+  "line": 17
+ },
+ "hostile/cif_loop_ragged.cif": {
+  "code": "cif-loop-ragged",
+  "format": null,
+  "line": 17
+ },
+ "hostile/cif_loop_without_tags.cif": {
+  "code": "cif-loop-without-tags",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_loop_without_values.cif": {
+  "code": "cif-loop-without-values",
+  "format": null,
+  "line": 101
+ },
+ "hostile/cif_missing_column_id.cif": {
+  "code": "cif-missing-column",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_missing_column_z.cif": {
+  "code": "cif-missing-column",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_mixed_line_endings.cif": {
+  "code": "mixed-line-endings",
+  "format": null,
+  "line": 21
+ },
+ "hostile/cif_mixed_loop.cif": {
+  "code": "cif-mixed-loop",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_model_text.cif": {
+  "code": "cif-bad-model-number",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_model_zero.cif": {
+  "code": "cif-bad-model-number",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_models_differ.cif": {
+  "code": "models-differ",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_nan_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_no_atom_site.cif": {
+  "code": "cif-no-atom-site",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_non_ascii_title.cif": {
+  "code": "not-text",
+  "format": null,
+  "line": 5
+ },
+ "hostile/cif_nul_byte.cif": {
+  "code": "not-text",
+  "format": null,
+  "line": 8
+ },
+ "hostile/cif_occupancy_text.cif": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_occupancy_two.cif": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_only_comment_forced.cif": {
+  "code": "cif-no-data-block",
+  "format": "mmcif",
+  "line": null
+ },
+ "hostile/cif_quoted_group_and_element_are_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_quoted_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_save_frame.cif": {
+  "code": "cif-reserved-word",
+  "format": null,
+  "line": 5
+ },
+ "hostile/cif_seq_text.cif": {
+  "code": "cif-bad-field",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_seven_decimals_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_single_item_atom_site.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_stray_value.cif": {
+  "code": "cif-stray-value",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_tag_at_end_without_value.cif": {
+  "code": "cif-tag-without-value",
+  "format": null,
+  "line": 101
+ },
+ "hostile/cif_tag_without_category.cif": {
+  "code": "cif-bad-tag",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_tag_without_value.cif": {
+  "code": "cif-tag-without-value",
+  "format": null,
+  "line": 4
+ },
+ "hostile/cif_text_before_data.cif": {
+  "code": "cif-text-before-data",
+  "format": "mmcif",
+  "line": 2
+ },
+ "hostile/cif_truncated_mid_row.cif": {
+  "code": "cif-loop-ragged",
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_two_data_blocks.cif": {
+  "code": "cif-multiple-data-blocks",
+  "format": null,
+  "line": 101
+ },
+ "hostile/cif_uncertainty_x.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_unknown_occupancy_is_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/cif_unknown_y.cif": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 35
+ },
+ "hostile/cif_unterminated_quote.cif": {
+  "code": "cif-unterminated-quote",
+  "format": null,
+  "line": 5
+ },
+ "hostile/cif_unterminated_text_field.cif": {
+  "code": "cif-unterminated-text-field",
+  "format": null,
+  "line": 6
+ },
+ "hostile/cif_upper_case_keywords_are_accepted.cif": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_all_atoms_in_one_place.pdb": {
+  "code": "atoms-too-close",
+  "format": null,
+  "line": 5
+ },
+ "hostile/pdb_all_atoms_twice.pdb": {
+  "code": "duplicate-atom",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_alt_loc_symbol.pdb": {
+  "code": "bad-alt-loc",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_anisou_bad_numbers.pdb": {
+  "code": "bad-anisou",
+  "format": null,
+  "line": 5
+ },
+ "hostile/pdb_anisou_other_atom.pdb": {
+  "code": "anisou-mismatch",
+  "format": null,
+  "line": 5
+ },
+ "hostile/pdb_anisou_without_atom.pdb": {
+  "code": "anisou-mismatch",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_atom_after_last_endmdl.pdb": {
+  "code": "atom-outside-model",
+  "format": null,
+  "line": 208
+ },
+ "hostile/pdb_atom_name_empty.pdb": {
+  "code": "bad-atom-name",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_atom_name_lower_case_is_accepted.pdb": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_atom_record_one_column_short.pdb": {
+  "code": "atom-record-short",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_atom_record_short.pdb": {
+  "code": "atom-record-short",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_atoms_before_first_model.pdb": {
+  "code": "atom-outside-model",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_atoms_too_close.pdb": {
+  "code": "atoms-too-close",
+  "format": null,
+  "line": 5
+ },
+ "hostile/pdb_b_factor_exponent.pdb": {
+  "code": "bad-b-factor",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_b_factor_nan.pdb": {
+  "code": "bad-b-factor",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_bad_model_record.pdb": {
+  "code": "bad-model-record",
+  "format": null,
+  "line": 71
+ },
+ "hostile/pdb_bare_carriage_return.pdb": {
+  "code": "bare-carriage-return",
+  "format": null,
+  "line": 6
+ },
+ "hostile/pdb_blank_coordinate.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_blank_line_between_records.pdb": {
+  "code": "blank-line",
+  "format": null,
+  "line": 11
+ },
+ "hostile/pdb_blank_line_first.pdb": {
+  "code": "blank-line",
+  "format": null,
+  "line": 1
+ },
+ "hostile/pdb_blank_line_then_record_after_end.pdb": {
+  "code": "record-after-end",
+  "format": null,
+  "line": 74
+ },
+ "hostile/pdb_blank_lines_after_end_are_accepted.pdb": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_chain_symbol.pdb": {
+  "code": "bad-chain-id",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_charge_plus_first.pdb": {
+  "code": "bad-charge",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_charge_symbol.pdb": {
+  "code": "bad-charge",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_collapsed_ligand.pdb": {
+  "code": "atoms-too-close",
+  "format": null,
+  "line": 62
+ },
+ "hostile/pdb_comma_decimal.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_conect_bad_field.pdb": {
+  "code": "bad-conect",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_conect_left_justified.pdb": {
+  "code": "bad-conect",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_conect_no_serial.pdb": {
+  "code": "bad-conect",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_conect_short_block.pdb": {
+  "code": "bad-conect",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_conect_unknown_atom.pdb": {
+  "code": "conect-unknown-atom",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_coordinate_with_one_decimal.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_coordinate_with_two_decimals.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_delete_byte.pdb": {
+  "code": "not-text",
+  "format": null,
+  "line": 10
+ },
+ "hostile/pdb_duplicate_model_number.pdb": {
+  "code": "duplicate-model-number",
+  "format": null,
+  "line": 138
+ },
+ "hostile/pdb_element_blank.pdb": {
+  "code": "element-missing",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_element_left_justified.pdb": {
+  "code": "bad-element",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_element_lower_case.pdb": {
+  "code": "bad-element",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_element_missing_short_line.pdb": {
+  "code": "element-missing",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_element_unknown.pdb": {
+  "code": "bad-element",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_empty.pdb": {
+  "code": "empty-file",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_empty_model.pdb": {
+  "code": "no-atoms",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_endmdl_without_model.pdb": {
+  "code": "endmdl-without-model",
+  "format": null,
+  "line": 72
+ },
+ "hostile/pdb_ends_with_endmdl_is_accepted.pdb": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_exponent_1e30.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_exponent_small.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_first_model_differs.pdb": {
+  "code": "models-differ",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_forced_as_mmcif.pdb": {
+  "code": "cif-text-before-data",
+  "format": "mmcif",
+  "line": 1
+ },
+ "hostile/pdb_four_decimals.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_hetatm_record_short.pdb": {
+  "code": "atom-record-short",
+  "format": null,
+  "line": 52
+ },
+ "hostile/pdb_hex_coordinate.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_infinity.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_insertion_symbol.pdb": {
+  "code": "bad-insertion-code",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_largest_coordinates_are_accepted.pdb": {
+  "code": null,
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_line_of_81_characters.pdb": {
+  "code": "line-too-long",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_line_too_long.pdb": {
+  "code": "line-too-long",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_minus_infinity.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_mixed_line_endings.pdb": {
+  "code": "mixed-line-endings",
+  "format": null,
+  "line": 21
+ },
+ "hostile/pdb_model_not_closed.pdb": {
+  "code": "model-not-closed",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_model_with_fewer_atoms.pdb": {
+  "code": "models-differ",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_model_zero.pdb": {
+  "code": "bad-model-record",
+  "format": null,
+  "line": 71
+ },
+ "hostile/pdb_models_differ.pdb": {
+  "code": "models-differ",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_nan_x.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_nested_model.pdb": {
+  "code": "nested-model",
+  "format": null,
+  "line": 9
+ },
+ "hostile/pdb_no_atoms.pdb": {
+  "code": "no-atoms",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_no_decimals.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_non_ascii_remark.pdb": {
+  "code": "not-text",
+  "format": null,
+  "line": 2
+ },
+ "hostile/pdb_nul_byte.pdb": {
+  "code": "not-text",
+  "format": null,
+  "line": 10
+ },
+ "hostile/pdb_occupancy_negative.pdb": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_occupancy_one_decimal.pdb": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_occupancy_one_point_zero_one.pdb": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_occupancy_text.pdb": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_occupancy_two.pdb": {
+  "code": "bad-occupancy",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_one_atom_twice.pdb": {
+  "code": "duplicate-atom",
+  "format": null,
+  "line": 5
+ },
+ "hostile/pdb_only_remark.pdb": {
+  "code": "no-atoms",
+  "format": null,
+  "line": null
+ },
+ "hostile/pdb_plus_sign.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_random_bytes.pdb": {
+  "code": "not-text",
+  "format": null,
+  "line": 1
+ },
+ "hostile/pdb_record_after_end.pdb": {
+  "code": "record-after-end",
+  "format": null,
+  "line": 73
+ },
+ "hostile/pdb_residue_name_blank.pdb": {
+  "code": "bad-residue-name",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_residue_name_symbol.pdb": {
+  "code": "bad-residue-name",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_residue_number_blank.pdb": {
+  "code": "bad-residue-number",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_residue_number_gap.pdb": {
+  "code": "bad-residue-number",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_residue_number_letter.pdb": {
+  "code": "bad-residue-number",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_second_entry_after_end.pdb": {
+  "code": "record-after-end",
+  "format": null,
+  "line": 73
+ },
+ "hostile/pdb_serial_blank.pdb": {
+  "code": "bad-serial",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_serial_gap.pdb": {
+  "code": "bad-serial",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_serial_letters.pdb": {
+  "code": "bad-serial",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_serial_negative.pdb": {
+  "code": "bad-serial",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_space_inside.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_spacer_12.pdb": {
+  "code": "nonblank-spacer",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_spacer_21.pdb": {
+  "code": "nonblank-spacer",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_spacer_28_30.pdb": {
+  "code": "nonblank-spacer",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_tab_in_atom_line.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_ter_bad_serial.pdb": {
+  "code": "bad-ter",
+  "format": null,
+  "line": 49
+ },
+ "hostile/pdb_text_abc.pdb": {
+  "code": "bad-coordinate",
+  "format": null,
+  "line": 4
+ },
+ "hostile/pdb_truncated_after_atoms.pdb": {
+  "code": "missing-end",
+  "format": null,
+  "line": 68
+ },
+ "hostile/pdb_truncated_mid_line.pdb": {
+  "code": "atom-record-short",
+  "format": null,
+  "line": 31
+ },
+ "hostile/pdb_truncated_no_end.pdb": {
+  "code": "missing-end",
+  "format": null,
+  "line": 71
+ },
+ "hostile/pdb_unknown_record.pdb": {
+  "code": "unknown-record",
+  "format": null,
+  "line": 2
+ },
+ "hostile/pdb_whitespace_only.pdb": {
+  "code": "empty-file",
+  "format": null,
+  "line": null
+ },
+ "hostile/unknown_format_json.txt": {
+  "code": "unknown-format",
+  "format": null,
+  "line": null
+ },
+ "hostile/unknown_format_text.txt": {
+  "code": "unknown-format",
+  "format": null,
+  "line": null
+ },
+ "hostile/unknown_format_xyz.txt": {
+  "code": "unknown-format",
+  "format": null,
+  "line": null
+ }
+}

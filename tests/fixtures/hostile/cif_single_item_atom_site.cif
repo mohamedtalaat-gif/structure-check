@@ -1,0 +1,10 @@
+data_X
+_atom_site.group_PDB ATOM
+_atom_site.id 1
+_atom_site.type_symbol C
+_atom_site.label_atom_id CA
+_atom_site.label_comp_id ALA
+_atom_site.label_asym_id A
+_atom_site.Cartn_x 1.0
+_atom_site.Cartn_y 2.0
+_atom_site.Cartn_z 3.0
