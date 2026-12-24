@@ -191,7 +191,7 @@ To see whether the tests would notice a mistake, I changed the package in 136 wa
 
 The structure in the tests is made up (`tests/synth.py`): a peptide on a helix, a heme-like group with an iron, a small ligand, three waters and two atoms with alternate locations. It is not a real structure and says so in its header. The files in `tests/fixtures/` come from it through `scripts/make_fixtures.py`, except four that gemmi and Biopython wrote from it. The real files named under Limits were read from my disk and are not in this repository; `scripts/cross_check.py` compares this tool with gemmi, and with Biopython where asked, on any files or folders you give it.
 
-The reference values were written with gemmi (MPL-2.0, Wojdyr 2022, JOSS 7:4200) and Biopython (BSD-3-Clause, Cock et al. 2009, Bioinformatics 25:1422), versions in `tests/fixtures/reference-values.json`. The formats are the wwPDB format description 3.3 (2011) and the CIF 1.1 syntax (Hall SR, Allen FH, Brown ID (1991) Acta Cryst A47:655). I wrote the code for the structure checks of BrainPermit (Gabr Lab, Columbia University) and took no code from other tools.
+The reference values were written with gemmi (MPL-2.0, Wojdyr 2022, JOSS 7:4200) and Biopython (BSD-3-Clause, Cock et al. 2009, Bioinformatics 25:1422), versions in `tests/fixtures/reference-values.json`. The formats are the wwPDB format description 3.3 (2011) and the CIF 1.1 syntax (Hall SR, Allen FH, Brown ID (1991) Acta Cryst A47:655).
 
 ## Licence
 
